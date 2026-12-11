@@ -12,8 +12,7 @@ Clientes, animales, consultas y tratamientos en un solo panel.
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap&logoColor=white)
 
-<!-- CAPTURA PRINCIPAL: guarda una imagen del Dashboard en docs/dashboard.png y descomenta la línea de abajo -->
-<!-- ![Dashboard de VetApp](docs/dashboard.png) -->
+![Dashboard de VetApp](docs/dashboard.png)
 
 </div>
 
@@ -23,7 +22,7 @@ Clientes, animales, consultas y tratamientos en un solo panel.
 
 - [Sobre el proyecto](#-sobre-el-proyecto)
 - [Funcionalidades](#-funcionalidades)
-<!-- - [Capturas](#-capturas) -->
+- [Capturas](#-capturas)
 - [Cómo funciona](#-cómo-funciona)
 - [Instalación](#-instalación)
 - [Guía de uso](#-guía-de-uso)
@@ -53,12 +52,9 @@ Proyecto desarrollado de forma individual durante el ciclo de **Desarrollo de Ap
 
 ---
 
-<!--
-  CAPTURAS OCULTAS: cuando tengas las imágenes en la carpeta docs/, borra la
-  apertura de este comentario (con estas tres líneas) y su cierre, al final de
-  la sección. Haz lo mismo con el comentario de la línea Capturas del índice.
-
 ## 📸 Capturas
+
+*Capturas con datos de ejemplo.*
 
 | Dashboard | Animales |
 | :---: | :---: |
@@ -69,8 +65,6 @@ Proyecto desarrollado de forma individual durante el ciclo de **Desarrollo de Ap
 | ![Consultas](docs/consultas.png) | ![Tratamientos de una consulta](docs/tratamientos-consulta.png) |
 
 ---
-
--->
 
 ## 🧩 Cómo funciona
 
